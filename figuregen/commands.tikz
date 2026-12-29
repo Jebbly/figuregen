@@ -121,7 +121,7 @@
             \node[anchor=center, minimum width=\figuregenWidth, minimum height=\figuregenHeight, rotate=\figuregenRotation, text={\figuregenFillColor},
                 inner sep=0, outer sep=0] at (\figuregenName.center)
             {
-                \begin{minipage}[c][\figuregenHeight-\figuregenVerticalPadding-\figuregenVerticalPadding][\figuregenVerticalAlignment]{\figuregenWidth-\figuregenHorizontalPadding-\figuregenHorizontalPadding} 
+                \begin{minipage}[c][\figuregenWidth-\figuregenHorizontalPadding-\figuregenHorizontalPadding][\figuregenVerticalAlignment]{\figuregenHeight-\figuregenVerticalPadding-\figuregenVerticalPadding} 
                     \figuregenHorizontalAlignment
                     \fontsize{\figuregenFontSize}{\figuregenFontSize} \selectfont
                     \textpdfrender{TextRenderingMode=Stroke, StrokeColor={\figuregenStrokeColor}, LineWidth=\figuregenStrokeWidth}{\figuregenContent\strut}
@@ -133,7 +133,7 @@
         \node[anchor=center, minimum width=\figuregenWidth, minimum height=\figuregenHeight, rotate=\figuregenRotation, text={\figuregenFillColor},
             inner sep=0, outer sep=0] at (\figuregenName.center)
         {
-            \begin{minipage}[c][\figuregenHeight-\figuregenVerticalPadding-\figuregenVerticalPadding][\figuregenVerticalAlignment]{\figuregenWidth-\figuregenHorizontalPadding-\figuregenHorizontalPadding} 
+            \begin{minipage}[c][\figuregenWidth-\figuregenHorizontalPadding-\figuregenHorizontalPadding][\figuregenVerticalAlignment]{\figuregenHeight-\figuregenVerticalPadding-\figuregenVerticalPadding} 
                 \figuregenHorizontalAlignment
                 \fontsize{\figuregenFontSize}{\figuregenFontSize} \selectfont
                 \textpdfrender{TextRenderingMode=Fill, FillColor={\figuregenFillColor}}{\figuregenContent\strut}
